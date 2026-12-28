@@ -490,12 +490,12 @@
   resolved "https://registry.yarnpkg.com/@types/json-schema/-/json-schema-7.0.11.tgz#d421b6c527a3037f7c84433fd2c4229e016863d3"
   integrity sha512-wOuvG1SN4Us4rez+tylwwwCV1psiNVOkJeM3AUWUNWg/jDQY2+HE/444y5gc+jBmRqASOm2Oeh5c1axHobwRKQ==
 
-"@types/node@22.19.19":
-  version "22.19.19"
-  resolved "https://registry.yarnpkg.com/@types/node/-/node-22.19.19.tgz#3124bf26ded54168b768138321fef99b420c6112"
-  integrity sha512-dyh/xO2Fh5bYrfWaaqGrRQQGkNdmYw6AmaAUvYeUMNTWQtvb796ikLdmTchRmOlOiIJ1TDXfWgVx1QkUlQ6Hew==
+"@types/node@22.7.9":
+  version "22.7.9"
+  resolved "https://registry.yarnpkg.com/@types/node/-/node-22.7.9.tgz#2bf2797b5e84702d8262ea2cf843c3c3c880d0e9"
+  integrity sha512-jrTfRC7FM6nChvU7X2KqcrgquofrWLFDeYC1hKfwNWomVvrn7JIksqf344WN2X/y8xrgqBd2dJATZV4GbatBfg==
   dependencies:
-    undici-types "~6.21.0"
+    undici-types "~6.19.2"
 
 "@types/node@26.6.12":
   version "26.6.12"
@@ -504,10 +504,10 @@
   dependencies:
     undici-types "~8.9.0"
 
-"@vercel/error-utils@2.2.2":
-  version "2.2.2"
-  resolved "https://registry.yarnpkg.com/@vercel/error-utils/-/error-utils-2.2.2.tgz#43b903aaa8765103f0e201ffda9399cfa1491517"
-  integrity sha512-/9u0e2pRp3KlBb3xOH6Al/UsK8EazxmsDYgrba7Byx3hJXLirJuF4MQBlFHc+NLBXgD/aun4OeS+9D5gyd9nqQ==
+"@vercel/error-utils@2.2.6":
+  version "2.2.6"
+  resolved "https://registry.yarnpkg.com/@vercel/error-utils/-/error-utils-2.2.6.tgz#f7c60e539c3db330ee37946ed253bb1e5d3e3af4"
+  integrity sha512-1OBBkblgfcb2Y25yVdYk4g33Ls7lgKFiV15dGudpQCN/N/215iHXFFZyj5tpHWIIOGUdz+MNhgbpjy3dPiCxNQ==
 
 "@vercel/nft@1.11.2":
   version "1.11.2"
@@ -527,18 +527,18 @@
     picomatch "^4.0.4"
     resolve-from "^5.0.0"
 
-"@vercel/node@40.0.0":
-  version "40.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/node/-/node-40.0.0.tgz#22a68c1945964a9fade9b63823cb9f3b9f55c8ca"
-  integrity sha512-nXgvrm9tY6dhfTILLFhrHgBHnTyacFXm7JI/ysFe6mowkzdhRkXrlRfIuQdi0esGYcFdmrbXfMUXgGL46cM70Q==
+"@vercel/node@44.0.0":
+  version "44.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/node/-/node-44.0.0.tgz#68938387d73cb73452e574f1ed0824b6ea932b38"
+  integrity sha512-l2OGAZiGZUAHKWGgI01FBB/Yz9hO4HlIYzat79pCNfdNszECX98Z1lxUXPhepmnJyb4+X+7JIWe67PO0rWM2bQ==
   dependencies:
     "@edge-runtime/node-utils" "2.3.0"
     "@edge-runtime/primitives" "4.1.0"
     "@edge-runtime/vm" "3.2.0"
-    "@types/node" "22.19.19"
-    "@vercel/error-utils" "2.2.2"
+    "@types/node" "22.7.9"
+    "@vercel/error-utils" "2.2.6"
     "@vercel/nft" "1.11.2"
-    "@vercel/static-config" "3.4.5"
+    "@vercel/static-config" "3.4.9"
     async-listen "3.0.0"
     cjs-module-lexer "1.2.3"
     edge-runtime "2.5.9"
@@ -553,11 +553,12 @@
     tsx "4.21.0"
     typescript "npm:typescript@5.9.3"
     undici "5.28.4"
+    undici-types "6.19.2"
 
-"@vercel/static-config@3.4.5":
-  version "3.4.5"
-  resolved "https://registry.yarnpkg.com/@vercel/static-config/-/static-config-3.4.5.tgz#d57c1f1080765a3b602b2ee0c176c36c818085a4"
-  integrity sha512-j8hKQOVSuNqcjb05kixrxBYFd3npSCm5nNjQ6nypjYSXAhdgvNI04Qj9Sxp8OnUdaELuTVbl8L4/5bUViBjhiQ==
+"@vercel/static-config@3.4.9":
+  version "3.4.9"
+  resolved "https://registry.yarnpkg.com/@vercel/static-config/-/static-config-3.4.9.tgz#300cc5c171430e69b4c13078cd6357203b98f7ee"
+  integrity sha512-kxgEF2AbAVFC9lXX/Gq0KkCHVxJoXy9UpZIse+ymP5CpwPgTNNDm7J628DLtmxDoYuuMqb/sTp0rkapjrU319Q==
   dependencies:
     ajv "8.6.3"
     json-schema-to-ts "1.6.4"
@@ -1186,10 +1187,15 @@ tsx@4.21.0:
   resolved "https://registry.yarnpkg.com/typescript/-/typescript-5.9.3.tgz#5b4f59e15310ab17a216f5d6cf53ee476ede670f"
   integrity sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==
 
-undici-types@~6.21.0:
-  version "6.21.0"
-  resolved "https://registry.yarnpkg.com/undici-types/-/undici-types-6.21.0.tgz#691d00af3909be93a7faa13be61b3a5b50ef12cb"
-  integrity sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==
+undici-types@6.19.2:
+  version "6.19.2"
+  resolved "https://registry.yarnpkg.com/undici-types/-/undici-types-6.19.2.tgz#215f35d42793966563f3bacb1f768cbc396e0a2c"
+  integrity sha512-jvI+p8VJnrOIQ8AU4PyB1ytW68EyrLnI2xvCO3e5umm3nmhNjpugMD1wo+X994PyvUT9dWS/k3vO1wwRIh730Q==
+
+undici-types@~6.19.2:
+  version "6.19.8"
+  resolved "https://registry.yarnpkg.com/undici-types/-/undici-types-6.19.8.tgz#35111c9d1437ab83a7cdc0abae2f26d88eda0a02"
+  integrity sha512-ve2KP6f/JnbPBFyobGHuerC9g1FYGn/F8n1LWTwNxCEzd6IfqTwUQcNXgEtmmQ6DlRrC1hrSrBnCZPokRrDHjw==
 
 undici-types@~8.9.0:
   version "8.9.0"

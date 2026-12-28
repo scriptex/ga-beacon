@@ -24,6 +24,6 @@
 	"dependencies": {},
 	"devDependencies": {
 		"@types/node": "26.6.12",
-		"@vercel/node": "40.0.0"
+		"@vercel/node": "44.0.0"
 	}
 }
